@@ -1,5 +1,5 @@
 ## **Step-by-Step Guide: Install Splunk on Ubuntu Server (Main Splunk Server)**
-#### **Step 4: Install Splunk on Main Server**
+#### **Step 1: Install Splunk on Main Server**
  1.  Download and install Splunk Enterprise:
   ```
   wget -O splunk-9.4.0-6b4ebe426ca6-linux-amd64.deb "https://download.splunk.com/products/splunk/releases/9.4.0/linux/splunk-9.4.0-6b4ebe426ca6-linux-amd64.deb"
